@@ -1,3 +1,6 @@
+🔗 **Live demo:** https://YOUR-APP-LINK.streamlit.app
+
+**How to use:** Paste any suspicious SMS, email, job offer or call transcript into the box and click Analyze. You get a risk score, scam type, warning signs and next steps. Please don't enter real passwords or OTPs.
 # ScamShield AI
 Experimental hackathon prototype for scam screening. Uses lexical rules and a logistic regression model trained on a tiny synthetic dataset; optional Gemini explanations. No live website reputation checks. Not a validated fraud detector.
 
